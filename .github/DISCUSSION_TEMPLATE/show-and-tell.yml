@@ -1,0 +1,29 @@
+title: "[Show and tell] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share public Adagio examples, demos, workflows, or results. Only include material you have permission to share publicly.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What are you sharing?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Add public-safe context, screenshots, links, or steps.
+    validations:
+      required: false
+  - type: checkboxes
+    id: public-safe
+    attributes:
+      label: Public posting checklist
+      options:
+        - label: I have permission to share the material in this post publicly.
+          required: true
+        - label: I have not included credentials, tokens, secrets, customer data, protected health information, proprietary datasets, or security vulnerability details.
+          required: true

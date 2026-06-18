@@ -1,0 +1,35 @@
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for public Adagio ideas, workflow improvements, and early feature suggestions. Do not include private data, confidential customer details, or security vulnerability details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What user need, workflow gap, or community need does this address?
+      placeholder: Describe the problem in public-safe terms.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed direction
+      description: What would you like to see changed or added?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or related work
+      description: Are there existing workarounds, tools, docs, or examples that are relevant?
+    validations:
+      required: false
+  - type: checkboxes
+    id: public-safe
+    attributes:
+      label: Public posting checklist
+      options:
+        - label: I have not included credentials, tokens, secrets, customer data, protected health information, proprietary datasets, or security vulnerability details.
+          required: true

@@ -1,0 +1,28 @@
+title: "[General] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for general public Adagio community conversation. For support questions, Q&A is usually a better fit. For feature suggestions, use Ideas.
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic
+      description: What would you like to discuss?
+      placeholder: Keep the topic public-safe and relevant to Adagio.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Add any public-safe background or links.
+    validations:
+      required: false
+  - type: checkboxes
+    id: public-safe
+    attributes:
+      label: Public posting checklist
+      options:
+        - label: I have not included credentials, tokens, secrets, customer data, protected health information, proprietary datasets, or security vulnerability details.
+          required: true

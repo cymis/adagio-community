@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a public question
+    url: https://github.com/cymis/adagio-community/discussions/categories/q-a
+    about: Use Q&A for public support questions.
+  - name: Suggest an idea
+    url: https://github.com/cymis/adagio-community/discussions/categories/ideas
+    about: Use Ideas for feature suggestions and workflow proposals.
+  - name: Read security guidance
+    url: https://github.com/cymis/adagio-community/blob/main/SECURITY.md
+    about: Do not report security issues publicly.
