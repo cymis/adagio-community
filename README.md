@@ -2,13 +2,13 @@
 
 This repository is the public community space for Adagio.
 
-It is intentionally light: it hosts GitHub Discussions, community guidance, and public-facing coordination. It does not contain Adagio product source code, private implementation details, credentials, customer data, or non-public datasets.
+This repository is for discussions, community guidance, issues, and help requests. It does not contain Adagio product source code, private implementation details, credentials, customer data, datasets.
 
 ## Join the Discussion
 
 Use GitHub Discussions here:
 
-https://github.com/cymis/adagio-community/discussions
+<https://github.com/cymis/adagio-community/discussions>
 
 Recommended categories:
 
